@@ -1,139 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#092b45">
-<title>Mystery Island: The Lost Crown</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hritik Biswal | Electrical Engineer</title>
 <style>
-:root{--gold:#ffd66b;--navy:#092b45;--glass:rgba(7,31,49,.82)}
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#092b45;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;touch-action:none;user-select:none}
-canvas{display:block;width:100vw;height:100dvh;background:#69c69a}
-#top{position:fixed;top:env(safe-area-inset-top,10px);left:10px;right:10px;display:flex;align-items:center;justify-content:space-between;gap:6px;pointer-events:none;z-index:2}
-.stat{background:var(--glass);border:1px solid #ffffff35;border-radius:14px;padding:7px 10px;font-size:13px;font-weight:850;box-shadow:0 5px 18px #06263b55;backdrop-filter:blur(8px);white-space:nowrap}
-#brand{font-size:12px;letter-spacing:1.2px;color:var(--gold)}
-#controls{position:fixed;left:0;right:0;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:end;padding:0 15px;z-index:3;pointer-events:none}
-.pad{display:grid;grid-template-columns:52px 52px 52px;grid-template-rows:48px 48px;gap:4px;pointer-events:auto}
-.ctrl{border:1px solid #ffffff65;border-radius:15px;background:#092b45c9;color:white;font-size:22px;font-weight:900;box-shadow:0 5px 12px #09243b66;touch-action:none;padding:0}
-#up{grid-column:2}#left{grid-column:1;grid-row:2}#down{grid-column:2;grid-row:2}#right{grid-column:3;grid-row:2}
-.actions{display:flex;align-items:end;gap:9px;pointer-events:auto}
-.action{border:2px solid #fff7;border-radius:50%;width:68px;height:68px;background:linear-gradient(145deg,#ffe78b,#ffad39);color:#493015;font-weight:1000;font-size:12px;box-shadow:0 7px 18px #6a3d1c77;touch-action:manipulation}
-#sound{width:43px;height:43px;border-radius:50%;background:#092b45cc;color:white;border:1px solid #ffffff66;font-size:18px}
-#toast{position:fixed;left:50%;top:19%;transform:translate(-50%,-10px);background:#092b45ed;border:1px solid #ffdf82;border-radius:16px;padding:12px 16px;text-align:center;max-width:88vw;width:max-content;opacity:0;pointer-events:none;transition:.25s;z-index:5;box-shadow:0 8px 28px #051d30aa}
-#toast.show{opacity:1;transform:translate(-50%,0)}
-#toast b{display:block;color:var(--gold);font-size:16px;margin-bottom:3px}
-#menu,#pause,#win{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(145deg,#06243bdc,#092b45ee)}
-.panel{width:min(460px,100%);padding:25px 22px;border:1px solid #ffe18b99;border-radius:26px;text-align:center;background:linear-gradient(160deg,#1b6270f2,#10334ff5 72%);box-shadow:0 18px 60px #031b2dcc}
-.logo{font-size:clamp(35px,10vw,54px);font-weight:1000;line-height:.91;letter-spacing:-2px;color:#ffe18b;text-shadow:0 4px 0 #a85c28,0 8px 20px #061f37}
-.sub{font-size:13px;letter-spacing:2px;color:#baf2dc;font-weight:900;margin:12px 0 15px}
-.panel p{line-height:1.5;color:#e9f7ef;font-size:14px}
-.primary{border:0;border-radius:15px;padding:14px 22px;background:linear-gradient(120deg,#ffe88a,#ffb43e);color:#492e13;font-weight:1000;font-size:16px;box-shadow:0 5px 0 #b76b2e;width:100%;margin-top:8px}
-.secondary{border:1px solid #ffffff55;border-radius:13px;padding:11px 16px;background:#ffffff14;color:#fff;font-weight:800;margin-top:10px;width:100%}
-.hint{font-size:11px!important;color:#c2e8df!important}
-#quest{position:fixed;top:60px;left:10px;z-index:2;background:#092b45bd;border:1px solid #ffffff35;border-radius:12px;padding:7px 10px;font-size:11px;max-width:190px;pointer-events:none}
-#quest strong{color:#ffe18b}
-#progress{height:5px;background:#ffffff35;border-radius:8px;margin-top:5px;overflow:hidden}
-#bar{height:100%;width:0;background:linear-gradient(90deg,#ffe78b,#ff9f43);transition:width .2s}
-#maptag{position:fixed;right:10px;top:60px;z-index:2;background:#092b45bd;border:1px solid #ffffff35;border-radius:12px;padding:7px 10px;font-size:11px;pointer-events:none}
-@media(min-width:700px){.pad{transform:scale(1.12);transform-origin:bottom left}.action{width:76px;height:76px}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#0b1120;color:#f1f5f9;line-height:1.7}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#111c30;position:sticky;top:0}
+.logo{font-size:22px;font-weight:bold;color:#38bdf8}
+nav a{color:#e2e8f0;text-decoration:none;margin-left:20px;font-size:14px}
+section{padding:75px 9%;max-width:1150px;margin:auto}
+.hero{min-height:75vh;display:flex;flex-direction:column;justify-content:center}
+.tag{color:#38bdf8;font-weight:bold}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.15;margin:18px 0}
+h2{font-size:32px;margin-bottom:25px;color:#38bdf8}
+p{color:#b9c5d6;margin:12px 0}
+.btn{display:inline-block;background:#0284c7;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;margin-top:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#17243a;border:1px solid #263c58;padding:23px;border-radius:12px}
+.card h3{color:#7dd3fc;margin-bottom:10px}
+footer{text-align:center;padding:30px;background:#111c30;color:#94a3b8}
+a{color:#7dd3fc}
+@media(max-width:600px){header{padding:18px 5%;flex-wrap:wrap;gap:10px}nav a{margin-left:8px;font-size:12px}section{padding:55px 7%}}
 </style>
 </head>
 <body>
-<canvas id="game"></canvas>
-<div id="top"><div class="stat"><span id="brand">MYSTERY ISLAND</span><br>💎 <span id="gems">0</span>/5 &nbsp; 🪙 <span id="coins">0</span></div><div class="stat">❤️ <span id="hearts">3</span> &nbsp; ⭐ <span id="score">0</span></div></div>
-<div id="quest"><strong>YOUR QUEST</strong><br>Find the 5 ancient crystals!<div id="progress"><div id="bar"></div></div></div>
-<div id="maptag">📍 <span id="zone">Palm Bay</span></div>
-<div id="toast"><b id="toastTitle"></b><span id="toastBody"></span></div>
-<div id="controls">
- <div class="pad"><button class="ctrl" id="up">▲</button><button class="ctrl" id="left">◀</button><button class="ctrl" id="down">▼</button><button class="ctrl" id="right">▶</button></div>
- <div class="actions"><button id="sound" aria-label="Sound">🔊</button><button class="action" id="act">EXPLORE</button></div>
+
+<header>
+<div class="logo">HB.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<span class="tag">ELECTRICAL ENGINEERING STUDENT</span>
+<h1>Hi, I'm Hritik<br><span style="color:#38bdf8">Biswal.</span></h1>
+<p>Exploring Electrical Engineering, Power Systems, Smart Grid Technologies and Artificial Intelligence.</p>
+<p>Passionate about learning, innovation and building practical engineering solutions.</p>
+<a class="btn" href="#about">Explore My Portfolio ↓</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am Hritik Biswal, an Electrical Engineering student interested in modern power systems, electrical technologies and intelligent engineering solutions.</p>
+<p>My goal is to develop practical knowledge, improve my technical skills and contribute to the future of the electrical energy sector.</p>
+</section>
+
+<section id="skills">
+<h2>My Interests & Skills</h2>
+<div class="grid">
+<div class="card"><h3>Power Systems</h3><p>Power generation, transmission and distribution.</p></div>
+<div class="card"><h3>Smart Grid</h3><p>Modern grid technologies and renewable energy integration.</p></div>
+<div class="card"><h3>Deep Learning</h3><p>Artificial intelligence and neural network fundamentals.</p></div>
+<div class="card"><h3>Electrical Engineering</h3><p>Electrical machines, protection and power system fundamentals.</p></div>
 </div>
-<div id="menu"><div class="panel"><div class="logo">MYSTERY<br>ISLAND</div><div class="sub">THE LOST CROWN</div><p>🌴 A secret island. Five magical crystals. One forgotten temple.<br>Explore, collect treasures, solve clues and uncover the island's secret!</p><button class="primary" id="start">▶ START ADVENTURE</button><button class="secondary" id="reset">↻ NEW GAME</button><p class="hint">Move with the arrows • Tap EXPLORE near objects<br>Works offline after the game has loaded.</p></div></div>
-<div id="pause" style="display:none"><div class="panel"><div class="logo" style="font-size:38px">PAUSED</div><p>Take a little break, explorer!</p><button class="primary" id="resume">CONTINUE</button><button class="secondary" id="home">BACK TO TITLE</button></div></div>
-<div id="win" style="display:none"><div class="panel"><div class="logo" style="font-size:40px">YOU DID IT!</div><div class="sub">🏆 ISLAND LEGEND 🏆</div><p>You found all five crystals and opened the Forgotten Temple. The Lost Crown is safe again!</p><p id="finalScore"></p><button class="primary" id="again">PLAY AGAIN</button></div></div>
-<script>
-(()=>{
-const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
-let vw=innerWidth,vh=innerHeight,dpr=1;
-function resize(){vw=innerWidth;vh=innerHeight;dpr=Math.min(devicePixelRatio||1,2);canvas.width=Math.floor(vw*dpr);canvas.height=Math.floor(vh*dpr);canvas.style.width=vw+'px';canvas.style.height=vh+'px';ctx.setTransform(dpr,0,0,dpr,0,0)}addEventListener('resize',resize);resize();
-const T=64,WW=25,WH=19,worldW=WW*T,worldH=WH*T;
-const $=id=>document.getElementById(id);
-let player={x:3.2,y:3.2,face:0,walk:0},gems=0,coins=0,hearts=3,score=0,found=new Set(),running=false,paused=false,won=false;
-let keys={},held={},particles=[],floaters=[],last=0,clock=0,soundOn=true,audio=null;
-const rocks=[[8,7],[8,8],[8,9],[8,10],[15,6],[15,7],[4,9],[5,9],[19,12],[20,12],[11,14],[12,14]];
-const props=[
-{x:6,y:3,type:'crystal',id:'c1',title:'Moon Crystal',body:'The first crystal glows like moonlight. A clue appears: “Follow the water where the sun rises.”'},
-{x:20,y:4,type:'clue',id:'p1',title:'Explorer’s Journal',body:'The journal says: “The island has five crystals. The temple gate lies beyond the old stone bridge.”'},
-{x:12,y:8,type:'chest',id:'ch1',title:'Treasure Chest',body:'Amazing! You found 20 golden coins. Keep searching for the crystals.'},
-{x:18,y:10,type:'crystal',id:'c2',title:'Sun Crystal',body:'The Sun Crystal is yours! Its warm light reveals a path through the forest.'},
-{x:4,y:14,type:'clue',id:'p2',title:'Message in a Bottle',body:'“When the palms point west, look beside the blue lagoon.” What a mysterious message!'},
-{x:10,y:5,type:'crystal',id:'c3',title:'Forest Crystal',body:'A green crystal hidden among the trees! Three more treasures remain.'},
-{x:22,y:15,type:'chest',id:'ch2',title:'Golden Chest',body:'You discovered 35 bonus coins! Treasure hunter level: expert.'},
-{x:6,y:16,type:'crystal',id:'c4',title:'Ocean Crystal',body:'The Ocean Crystal sparkles. The Forgotten Temple is almost awake.'},
-{x:15,y:16,type:'crystal',id:'c5',title:'Star Crystal',body:'The final crystal! Now find the temple at the far north-east of the island.'},
-{x:22,y:2,type:'temple',id:'temple',title:'Forgotten Temple',body:'All five crystals fit into the ancient door. The Lost Crown shines again!'}
-];
-const enemy={x:16,y:10,t:0};
-function save(){try{localStorage.setItem('mystery-island-save',JSON.stringify({gems,coins,hearts,score,found:[...found],x:player.x,y:player.y}))}catch(e){}}
-function load(){try{let s=JSON.parse(localStorage.getItem('mystery-island-save')||'null');if(s){gems=s.gems||0;coins=s.coins||0;hearts=s.hearts??3;score=s.score||0;found=new Set(s.found||[]);player.x=s.x||3.2;player.y=s.y||3.2}}catch(e){}updateHud()}
-function reset(){gems=0;coins=0;hearts=3;score=0;found=new Set();player={x:3.2,y:3.2,face:0,walk:0};won=false;save();updateHud();toast('NEW ADVENTURE','Your island mystery begins!')}
-function updateHud(){$('gems').textContent=gems;$('coins').textContent=coins;$('hearts').textContent=''.padStart(hearts,'❤️')||'—';$('score').textContent=score;$('bar').style.width=(gems/5*100)+'%'}
-function toast(t,b){$('toastTitle').textContent=t;$('toastBody').textContent=b;$('toast').classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').classList.remove('show'),2600)}
-function beep(freq=650,dur=.12){if(!soundOn)return;try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.07,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+dur);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+dur)}catch(e){}}
-function blocked(x,y){if(x<.65||y<.65||x>WW-.65||y>WH-.65)return true;return rocks.some(([a,b])=>Math.abs(x-a)<.55&&Math.abs(y-b)<.55)}
-function particle(x,y,color,n=10){for(let i=0;i<n;i++){let a=Math.random()*Math.PI*2,s=30+Math.random()*100;particles.push({x:x*T+T/2,y:y*T+T/2,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:.45+Math.random()*.55,color})}}
-function nearest(){let best=null,d=99;for(let p of props){if(found.has(p.id)&&p.type!=='temple')continue;let z=Math.hypot(player.x-p.x,player.y-p.y);if(z<d){d=z;best=p}}return d<1.55?best:null}
-function interact(){let p=nearest();if(!p){toast('KEEP EXPLORING','Move close to a glowing object, clue, chest or temple.');return}if(p.type==='temple'){if(gems<5){toast('TEMPLE LOCKED',`You need ${5-gems} more crystal(s) to open this gate.`);beep(220)}else{$('win').style.display='flex';$('finalScore').textContent=`Final score: ${score.toLocaleString()} points • ${coins} coins`;won=true;beep(880,.3);particle(p.x,p.y,'#ffe58a',50)}return}
-found.add(p.id);let color='#ffe58a';if(p.type==='crystal'){gems++;score+=100;color='#b9fbff';toast('💎 '+p.title,p.body);beep(880,.18)}else if(p.type==='chest'){let reward=p.id==='ch1'?20:35;coins+=reward;score+=reward*5;toast('🧰 '+p.title,p.body);beep(740,.2)}else{score+=50;toast('📜 '+p.title,p.body);beep(550,.16)}particle(p.x,p.y,color,24);updateHud();save()}
-function worldToScreen(x,y,cam){return {x:x*T-cam.x,y:y*T-cam.y}}
-function drawPalm(x,y,cam){let p=worldToScreen(x,y,cam),bob=Math.sin(clock*1.5+x)*2;ctx.save();ctx.translate(p.x,p.y+bob);ctx.fillStyle='#8c5938';ctx.fillRect(-5,-2,10,32);ctx.fillStyle='#147b58';for(let i=0;i<6;i++){ctx.save();ctx.rotate(i*Math.PI/3+Math.sin(clock+x)*.035);ctx.beginPath();ctx.ellipse(0,-13,9,29,0,0,Math.PI*2);ctx.fill();ctx.restore()}ctx.fillStyle='#30a66e';ctx.beginPath();ctx.arc(0,-13,7,0,7);ctx.fill();ctx.restore()}
-function draw(){ctx.clearRect(0,0,vw,vh);let cam={x:Math.max(0,Math.min(worldW-vw,player.x*T-vw/2)),y:Math.max(0,Math.min(worldH-vh,player.y*T-vh/2))};
-let sky=ctx.createLinearGradient(0,0,0,vh);sky.addColorStop(0,'#79d5c0');sky.addColorStop(1,'#4eb18d');ctx.fillStyle=sky;ctx.fillRect(0,0,vw,vh);
-let sx=Math.floor(cam.x/T),sy=Math.floor(cam.y/T),ex=Math.min(WW,sx+Math.ceil(vw/T)+2),ey=Math.min(WH,sy+Math.ceil(vh/T)+2);
-for(let y=sy;y<ey;y++)for(let x=sx;x<ex;x++){let p=worldToScreen(x,y,cam),v=(x*19+y*13)%9;ctx.fillStyle=v<2?'#83d89a':v<5?'#6dc68a':'#77ce91';ctx.fillRect(p.x,p.y,T+1,T+1);if((x*3+y*7)%11===0){ctx.fillStyle='#4ea879';ctx.beginPath();ctx.arc(p.x+15,p.y+18,3,0,7);ctx.fill()}}
- // winding sandy trail
- ctx.strokeStyle='#e8d49a';ctx.lineWidth=31;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-cam.x+T*2,-cam.y+T*5);ctx.bezierCurveTo(T*7-cam.x,T*2-cam.y,T*10-cam.x,T*12-cam.y,T*17-cam.x,T*9-cam.y);ctx.bezierCurveTo(T*20-cam.x,T*7-cam.y,T*21-cam.x,T*4-cam.y,T*23-cam.x,T*3-cam.y);ctx.stroke();
- // lagoon
- let lp=worldToScreen(13,11,cam);ctx.fillStyle='#37b7d0';ctx.beginPath();ctx.ellipse(lp.x+32,lp.y+30,104,68,-.25,0,7);ctx.fill();ctx.strokeStyle='#a5eff0';ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(lp.x+32,lp.y+30,83+Math.sin(clock*2)*3,48,-.25,0,7);ctx.stroke();
- // palms and rocks
- for(let [x,y] of [[2,2],[5,5],[11,2],[17,5],[23,8],[2,12],[9,15],[19,14],[7,11],[21,17]])drawPalm(x,y,cam);
- for(let [x,y] of rocks){let p=worldToScreen(x,y,cam);ctx.fillStyle='#687f78';ctx.beginPath();ctx.ellipse(p.x+32,p.y+38,20,14,0,0,7);ctx.fill();ctx.fillStyle='#a5b6a1';ctx.beginPath();ctx.ellipse(p.x+26,p.y+33,8,5,-.4,0,7);ctx.fill()}
- // flowers
- for(let i=0;i<24;i++){let x=(i*47+19)%WW,y=(i*31+4)%WH,p=worldToScreen(x,y,cam);ctx.fillStyle=['#fff0a3','#ff9fb5','#d9b6ff'][i%3];ctx.beginPath();ctx.arc(p.x+30,p.y+29,3,0,7);ctx.fill()}
- // pickups and props
- for(let p of props){if(found.has(p.id)&&p.type!=='temple')continue;let s=worldToScreen(p.x,p.y,cam),cx=s.x+32,cy=s.y+32,pulse=1+Math.sin(clock*4+p.x)*.08;
- if(p.type==='crystal'){ctx.save();ctx.translate(cx,cy-5);ctx.scale(pulse,pulse);ctx.shadowColor='#b8faff';ctx.shadowBlur=20;ctx.fillStyle=['#9cf7ff','#ffd86e','#c2a4ff','#71edc0','#ff9ed1'][Number(p.id.slice(1))-1];ctx.beginPath();ctx.moveTo(0,-21);ctx.lineTo(15,-3);ctx.lineTo(0,19);ctx.lineTo(-15,-3);ctx.closePath();ctx.fill();ctx.shadowBlur=0;ctx.strokeStyle='#ffffffaa';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,-18);ctx.lineTo(0,15);ctx.stroke();ctx.restore()}
- else if(p.type==='clue'){ctx.fillStyle='#fff0c7';ctx.fillRect(cx-11,cy-15,22,30);ctx.strokeStyle='#9b6630';ctx.strokeRect(cx-11,cy-15,22,30);ctx.fillStyle='#b57a3b';for(let j=0;j<3;j++)ctx.fillRect(cx-7,cy-8+j*7,14,2);ctx.fillStyle='#ffe27c';ctx.beginPath();ctx.arc(cx,cy-22,4,0,7);ctx.fill()}
- else if(p.type==='chest'){ctx.fillStyle='#9b5d29';ctx.fillRect(cx-17,cy-6,34,23);ctx.fillStyle='#d69a42';ctx.fillRect(cx-18,cy-13,36,12);ctx.fillStyle='#ffe17b';ctx.fillRect(cx-3,cy-7,6,12);ctx.strokeStyle='#713f25';ctx.strokeRect(cx-17,cy-6,34,23)}
- else{ctx.fillStyle='#8c6b4d';ctx.fillRect(cx-29,cy-22,58,48);ctx.fillStyle='#f0ce75';ctx.beginPath();ctx.moveTo(cx-35,cy-22);ctx.lineTo(cx,cy-49);ctx.lineTo(cx+35,cy-22);ctx.fill();ctx.fillStyle='#243e54';ctx.fillRect(cx-9,cy+1,18,25);ctx.fillStyle='#ffe27c';ctx.beginPath();ctx.arc(cx,cy-4,4,0,7);ctx.fill()}
- }
- // enemy shadow
- enemy.t+=.009;enemy.x=16+Math.sin(enemy.t)*1.45;enemy.y=10+Math.cos(enemy.t*.8)*1.1;let ep=worldToScreen(enemy.x,enemy.y,cam);ctx.fillStyle='#33425c';ctx.beginPath();ctx.ellipse(ep.x+32,ep.y+40,18,7,0,0,7);ctx.fill();ctx.fillStyle='#514b70';ctx.beginPath();ctx.arc(ep.x+32,ep.y+28,16,0,7);ctx.fill();ctx.fillStyle='#ffe47d';ctx.fillRect(ep.x+24,ep.y+24,4,4);ctx.fillRect(ep.x+36,ep.y+24,4,4);
- // player shadow/body animated
- let pp=worldToScreen(player.x,player.y,cam),bob=Math.sin(player.walk)*2.5;ctx.fillStyle='#245b51aa';ctx.beginPath();ctx.ellipse(pp.x+32,pp.y+49,17,7,0,0,7);ctx.fill();ctx.fillStyle='#eeb88d';ctx.beginPath();ctx.arc(pp.x+32,pp.y+25+bob,13,0,7);ctx.fill();ctx.fillStyle='#344d77';ctx.fillRect(pp.x+19,pp.y+36+bob,26,22);ctx.fillStyle='#f4d34f';ctx.fillRect(pp.x+19,pp.y+36+bob,26,5);ctx.fillStyle='#51362c';ctx.beginPath();ctx.arc(pp.x+32,pp.y+19+bob,13,Math.PI,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.fillRect(pp.x+26,pp.y+24+bob,3,3);ctx.fillRect(pp.x+35,pp.y+24+bob,3,3);
- // sparkle particles
- for(let i=particles.length-1;i>=0;i--){let q=particles[i];q.x+=q.vx*.016;q.y+=q.vy*.016;q.life-=.018;let x=q.x-cam.x,y=q.y-cam.y;if(q.life<=0){particles.splice(i,1);continue}ctx.globalAlpha=Math.max(0,q.life);ctx.fillStyle=q.color;ctx.beginPath();ctx.arc(x,y,3*q.life,0,7);ctx.fill();ctx.globalAlpha=1}
- // sun and island edge vignette
- ctx.fillStyle='#fff0a6';ctx.globalAlpha=.8;ctx.beginPath();ctx.arc(vw-44,100,17,0,7);ctx.fill();ctx.globalAlpha=1;
-}
-function move(dt){let dx=0,dy=0;if(keys.ArrowLeft||keys.a||held.left)dx--;if(keys.ArrowRight||keys.d||held.right)dx++;if(keys.ArrowUp||keys.w||held.up)dy--;if(keys.ArrowDown||keys.s||held.down)dy++;if(dx&&dy){dx*=.707;dy*=.707}if(dx||dy){player.face=Math.atan2(dy,dx);player.walk+=dt*13;let nx=player.x+dx*dt*3.4,ny=player.y+dy*dt*3.4;if(!blocked(nx,player.y))player.x=nx;if(!blocked(player.x,ny))player.y=ny}
- // enemy bumps: gentle, non-scary consequence with temporary grace
- if(!player.safeUntil&&Math.hypot(player.x-enemy.x,player.y-enemy.y)<.72){hearts=Math.max(0,hearts-1);player.safeUntil=performance.now()+1800;player.x=3.2;player.y=3.2;updateHud();save();toast('SHADOW BUMP!','You lost one heart and returned to the beach.');beep(180,.2);if(hearts===0){hearts=3;score=Math.max(0,score-100);toast('TAKE A BREATHER','The island gave you three fresh hearts. Keep going!');updateHud()}}
- if(player.safeUntil&&performance.now()>player.safeUntil)player.safeUntil=0;
-}
-function loop(t){let dt=Math.min((t-last)/1000||0,.04);last=t;clock+=dt;if(running&&!paused&&!won&&$('menu').style.display==='none'&&$('pause').style.display==='none'&&$('win').style.display==='none')move(dt);draw();requestAnimationFrame(loop)}
-$('start').onclick=()=>{$('menu').style.display='none';running=true;beep(660);toast('WELCOME, EXPLORER!','Your first crystal is waiting somewhere on the island.')};
-$('reset').onclick=()=>{reset();$('menu').style.display='none';running=true};
-$('act').onclick=interact;
-$('sound').onclick=()=>{soundOn=!soundOn;$('sound').textContent=soundOn?'🔊':'🔇';if(soundOn)beep(600)};
-$('resume').onclick=()=>{$('pause').style.display='none';paused=false};
-$('home').onclick=()=>{$('pause').style.display='none';$('menu').style.display='flex';paused=false};
-$('again').onclick=()=>{reset();$('win').style.display='none';running=true;won=false};
-document.addEventListener('keydown',e=>{keys[e.key]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();if(e.key===' '||e.key==='Enter')interact();if(e.key==='Escape'&&running){paused=true;$('pause').style.display='flex'}});
-document.addEventListener('keyup',e=>keys[e.key]=false);
-['up','down','left','right'].forEach(k=>{let b=$(k);b.addEventListener('pointerdown',e=>{e.preventDefault();held[k]=true;b.setPointerCapture(e.pointerId)});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>b.addEventListener(ev,()=>held[k]=false))});
-canvas.addEventListener('pointerdown',()=>{if(running&&!paused&&nearest())interact()});
-load();updateHud();requestAnimationFrame(loop);
-})();
-</script>
-</body></html>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>Power System Stability Using ANN and Backpropagation</h3>
+<p>Exploring artificial neural networks and backpropagation for power system stability analysis.</p>
+</div>
+<div class="card">
+<h3>Smart Grid Technologies</h3>
+<p>Learning about intelligent monitoring, smart metering and renewable energy integration.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Interested in engineering, technology and collaboration?</p>
+<p>Email: <a href="mailto:your-email@example.com">Add your email here</a></p>
+<p>GitHub: <a href="https://github.com/hritikbiswal211-source">Visit My GitHub</a></p>
+</section>
+
+<footer>
+© 2027 Hritik Biswal | Personal Engineering Portfolio
+</footer>
+
+</body>
+</html>
