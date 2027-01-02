@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,13 +6,11 @@
 
 <title>Hritik Biswal | Electrical Engineer | Power Systems & AI</title>
 
-<meta name="description" content="Official portfolio of Hritik Biswal, Electrical Engineering student at Government College of Engineering, Kalahandi. Explore substation SLD, renewable energy, power system stability, ANN and Smart Grid interests.">
-
-<meta name="keywords" content="Hritik Biswal, Electrical Engineering, Power Systems, Substation SLD, 220/132/33 kV, Renewable Energy, Solar Energy, Rain Energy, ANN, Backpropagation, Smart Grid, Deep Learning">
-
+<meta name="description" content="Official portfolio of Hritik Biswal, Electrical Engineering student at Government College of Engineering, Kalahandi. Explore substation SLD, renewable energy, power system stability, ANN, internships, and verified certifications.">
+<meta name="keywords" content="Hritik Biswal, Electrical Engineering, Power Systems, Substation SLD, 220/132/33 kV, Renewable Energy, OPTCL, OHPC, MCL, Hindalco, Siemens PLC, ANN, Backpropagation, Smart Grid, Deep Learning">
 <meta name="author" content="Hritik Biswal">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#08111f">
+<meta name="theme-color" content="#080f1c">
 
 <link rel="canonical" href="https://hritikbiswal211-source.github.io/">
 
@@ -32,13 +29,15 @@
   "@type": "Person",
   "name": "Hritik Biswal",
   "url": "https://hritikbiswal211-source.github.io/",
+  "email": "mailto:hritikbiswal211@gmail.com",
   "jobTitle": "Electrical Engineering Student",
   "alumniOf": {
     "@type": "CollegeOrUniversity",
     "name": "Government College of Engineering, Kalahandi"
   },
   "sameAs": [
-    "https://github.com/hritikbiswal211-source"
+    "https://github.com/hritikbiswal211-source",
+    "https://www.linkedin.com/in/hritik-biswal-7368642a1"
   ],
   "knowsAbout": [
     "Electrical Engineering",
@@ -48,8 +47,8 @@
     "Smart Grid Technologies",
     "Renewable Energy",
     "Artificial Neural Networks",
-    "Deep Learning",
-    "Power System Stability"
+    "MATLAB Simulink",
+    "Siemens SIMATIC PLC"
   ]
 }
 </script>
@@ -124,7 +123,7 @@ header {
 .nav-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 21px;
+  gap: 20px;
   align-items: center;
 }
 
@@ -153,7 +152,7 @@ section {
 }
 
 .hero-content {
-  max-width: 850px;
+  max-width: 860px;
 }
 
 .eyebrow {
@@ -190,7 +189,7 @@ section {
 }
 
 .hero p {
-  max-width: 700px;
+  max-width: 720px;
   font-size: 16px;
   color: var(--muted);
   margin-bottom: 14px;
@@ -204,7 +203,9 @@ section {
 }
 
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   padding: 12px 23px;
   border-radius: 7px;
   background: #0284c7;
@@ -212,6 +213,7 @@ section {
   color: white;
   font-size: 13px;
   font-weight: 700;
+  cursor: pointer;
   transition: .25s;
 }
 
@@ -229,6 +231,11 @@ section {
 .btn-outline:hover {
   background: var(--card);
   border-color: var(--blue);
+}
+
+.btn-sm {
+  padding: 8px 14px;
+  font-size: 12px;
 }
 
 .section-head {
@@ -306,6 +313,12 @@ section {
   gap: 20px;
 }
 
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 20px;
+}
+
 .card {
   background: linear-gradient(145deg,#14243a,#0e1b2e);
   border: 1px solid var(--border);
@@ -353,11 +366,17 @@ section {
   font-weight: 600;
 }
 
+.education-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
 .education-card {
   border-left: 3px solid var(--blue);
   background: var(--card);
   border-radius: 0 12px 12px 0;
-  padding: 27px;
+  padding: 24px 27px;
   border-top: 1px solid var(--border);
   border-right: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
@@ -365,20 +384,20 @@ section {
 
 .education-card h3 {
   font-family: 'Space Grotesk',sans-serif;
-  font-size: 22px;
-  margin-bottom: 7px;
+  font-size: 20px;
+  margin-bottom: 6px;
 }
 
 .education-card .degree {
   color: var(--cyan);
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 700;
 }
 
 .education-card p {
   color: var(--muted);
-  font-size: 14px;
-  margin-top: 10px;
+  font-size: 13.5px;
+  margin-top: 8px;
 }
 
 .project-card {
@@ -431,10 +450,71 @@ section {
   font-weight: 700;
 }
 
-.education-note {
+/* Polished Certificate Cards */
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.cert-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--cyan);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  margin-bottom: 12px;
+}
+
+.cert-meta {
+  font-size: 12px;
+  color: var(--green);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.cert-card h3 {
+  font-size: 16px;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+.cert-card p {
+  font-size: 12.5px;
   color: var(--muted);
-  font-size: 13px;
-  margin-top: 14px;
+  margin-bottom: 14px;
+}
+
+.cert-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.cert-subhead {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  color: #e0f2fe;
+  margin: 34px 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cert-subhead::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
 }
 
 .career-box {
@@ -447,15 +527,6 @@ section {
 .career-box p {
   color: var(--muted);
   margin-bottom: 15px;
-}
-
-.cert-note {
-  background: var(--card);
-  border: 1px dashed #36506b;
-  border-radius: 12px;
-  padding: 24px;
-  color: var(--muted);
-  font-size: 14px;
 }
 
 .contact-box {
@@ -472,13 +543,12 @@ section {
   margin: 12px auto;
 }
 
-.github-link {
-  display: inline-block;
-  margin-top: 22px;
-  color: var(--cyan);
-  font-weight: 700;
-  border-bottom: 1px solid var(--blue);
-  padding-bottom: 4px;
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 26px;
 }
 
 footer {
@@ -500,17 +570,17 @@ footer {
   .grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
   }
-
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
   .about-layout {
     grid-template-columns: 1fr;
   }
-
   .navbar {
     flex-direction: column;
     justify-content: center;
     padding: 13px 0;
   }
-
   .nav-links {
     justify-content: center;
     gap: 13px;
@@ -521,31 +591,24 @@ footer {
   .container {
     width: 90%;
   }
-
   section {
     padding: 65px 0;
   }
-
   .hero {
     min-height: 620px;
   }
-
   .hero h1 {
     letter-spacing: -2px;
   }
-
   .hero p {
     font-size: 14px;
   }
-
   .grid {
     grid-template-columns: 1fr;
   }
-
   .nav-links a {
-    font-size: 10px;
+    font-size: 10.5px;
   }
-
   .logo {
     font-size: 24px;
   }
@@ -555,7 +618,6 @@ footer {
   html {
     scroll-behavior: auto;
   }
-
   *,*::before,*::after {
     transition: none !important;
   }
@@ -575,7 +637,8 @@ footer {
       <a href="#education">Education</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
-      <a href="#career">Career</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -584,631 +647,394 @@ footer {
 <main>
 
 <!-- HOME -->
-
 <section class="hero" id="home">
   <div class="container hero-content">
-
     <span class="eyebrow">Electrical Engineering Portfolio</span>
-
     <h1>
       Hi, I'm Hritik<br>
       <span class="gradient">Biswal.</span>
     </h1>
-
     <h2>
-      Electrical Engineering Student |
-      Power Systems | Renewable Energy | AI
+      Electrical Engineering Student | Power Systems | Renewable Energy | AI
     </h2>
-
     <p>
-      Welcome to my professional portfolio. I am an Electrical
-      Engineering student interested in modern power systems,
-      substation engineering, renewable energy technologies,
-      Smart Grids and Artificial Intelligence.
+      Welcome to my professional portfolio. I am a final-year B.Tech Electrical Engineering student at Government College of Engineering, Kalahandi (2023–2027), focused on modern power systems, substation engineering, hydro &amp; thermal generation, Smart Grids, and Artificial Intelligence.
     </p>
-
-    <p>
-      I enjoy exploring technical concepts, developing
-      engineering projects and understanding how emerging
-      technologies can contribute to the future of electrical
-      energy systems.
-    </p>
-
     <div class="actions">
       <a class="btn" href="#projects">Explore My Projects →</a>
-
-      <a class="btn btn-outline"
-         href="https://github.com/hritikbiswal211-source"
-         target="_blank"
-         rel="noopener noreferrer">
-         Visit GitHub
-      </a>
+      <a class="btn btn-outline" href="HRITIK_CV.pdf" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/hritik-biswal-7368642a1" target="_blank" rel="noopener noreferrer">LinkedIn (21.5K+)</a>
     </div>
-
   </div>
 </section>
 
 <!-- ABOUT -->
-
 <section id="about">
   <div class="container">
-
     <div class="section-head">
       <div class="section-tag">Introduction</div>
       <h2 class="section-title">About Me</h2>
       <p class="section-intro">
-        An engineering student focused on technical learning,
-        practical projects and the evolving electrical energy sector.
+        An engineering student focused on practical industrial exposure, technical research, and the evolving electrical energy sector.
       </p>
     </div>
 
     <div class="about-layout">
-
       <div class="about-text">
-
         <p>
-          I am Hritik Biswal, pursuing a Bachelor of Technology
-          in Electrical Engineering at Government College of
-          Engineering, Kalahandi.
+          I am Hritik Biswal, pursuing a Bachelor of Technology in Electrical Engineering at Government College of Engineering, Kalahandi (Bhawanipatna, Odisha).
         </p>
-
         <p>
-          My primary technical interests include electrical
-          power systems, substation engineering, power
-          transmission and distribution, renewable energy
-          integration and Smart Grid Technologies.
+          My practical experience spans industrial internships across <strong>OPTCL (220/132/33 kV Grid Sub-Station)</strong>, <strong>OHPC (Burla Hydro Power House)</strong>, <strong>Mahanadi Coalfields Limited (E&amp;M TA Dept.)</strong>, and <strong>Hindalco Industries (Captive Power Plant)</strong>, giving me hands-on exposure to generation, EHV transmission, protection systems, and maintenance.
         </p>
-
         <p>
-          I have worked on academic projects involving
-          substation Single Line Diagrams at multiple voltage
-          levels, hybrid electricity generation using sunlight
-          and rainfall, and power system stability analysis
-          using Artificial Neural Networks and Backpropagation.
+          I combine core electrical engineering with <strong>MATLAB/Simulink, Siemens SIMATIC PLC, Python, and Machine Learning</strong>—including leading a project on power system transient stability using Artificial Neural Networks (ANN) and Backpropagation.
         </p>
-
-        <p>
-          I am also interested in applying Artificial
-          Intelligence and Deep Learning to engineering
-          problems, particularly in the electrical power sector.
-        </p>
-
-        <p>
-          My professional goal is to continuously strengthen
-          my technical knowledge, develop practical
-          engineering capabilities and contribute to
-          reliable, efficient and sustainable energy systems.
-        </p>
-
       </div>
 
       <div class="info-card">
-
         <div class="info-row">
           <div class="info-label">Name</div>
           <div class="info-value">Hritik Biswal</div>
         </div>
-
         <div class="info-row">
           <div class="info-label">Academic Qualification</div>
-          <div class="info-value">B.Tech – Electrical Engineering</div>
+          <div class="info-value">B.Tech – Electrical Engineering (2023–2027)</div>
         </div>
-
         <div class="info-row">
           <div class="info-label">Institution</div>
-          <div class="info-value">
-            Government College of Engineering, Kalahandi
-          </div>
+          <div class="info-value">Government College of Engineering, Kalahandi</div>
         </div>
-
         <div class="info-row">
-          <div class="info-label">Core Interest</div>
-          <div class="info-value">
-            Power Systems & Electrical Engineering
-          </div>
+          <div class="info-label">SGPA</div>
+          <div class="info-value">8.14 – 8.17 / 10 (Till 7th Semester)</div>
         </div>
-
         <div class="info-row">
-          <div class="info-label">Additional Interests</div>
-          <div class="info-value">
-            Renewable Energy, Smart Grid and AI
-          </div>
+          <div class="info-label">Email</div>
+          <div class="info-value"><a href="mailto:hritikbiswal211@gmail.com">hritikbiswal211@gmail.com</a></div>
         </div>
-
         <div class="info-row">
-          <div class="info-label">GitHub</div>
-          <div class="info-value">
-            hritikbiswal211-source
-          </div>
+          <div class="info-label">Phone</div>
+          <div class="info-value"><a href="tel:+917847822621">+91 78478 22621</a></div>
         </div>
-
       </div>
     </div>
   </div>
 </section>
 
 <!-- EDUCATION -->
-
 <section id="education">
   <div class="container">
-
     <div class="section-head">
       <div class="section-tag">Academic Background</div>
       <h2 class="section-title">Education</h2>
     </div>
 
-    <div class="education-card">
-
-      <h3>Government College of Engineering, Kalahandi</h3>
-
-      <div class="degree">
-        Bachelor of Technology (B.Tech)
+    <div class="education-stack">
+      <div class="education-card">
+        <h3>Government College of Engineering, Kalahandi, Bhawanipatna</h3>
+        <div class="degree">Bachelor of Technology (B.Tech) – Electrical Engineering | 2023 – 2027</div>
+        <p>SGPA: 8.14 – 8.17 / 10 (Till 7th Semester) · Reg. No: 2301110103</p>
       </div>
 
-      <p>
-        Specialization: Electrical Engineering
-      </p>
-
-      <p>
-        Currently pursuing undergraduate engineering
-        studies with academic interests in electrical
-        machines, power systems, Smart Grid Technologies,
-        renewable energy and intelligent engineering applications.
-      </p>
-
-      <div class="pill-list">
-        <span class="pill">Electrical Engineering</span>
-        <span class="pill">Power Systems</span>
-        <span class="pill">Smart Grid Technologies</span>
-        <span class="pill">Deep Learning</span>
-        <span class="pill">Marketing Management</span>
-        <span class="pill">Product Management</span>
+      <div class="education-card">
+        <h3>Maa Samaleswari HSS of Science &amp; Technology</h3>
+        <div class="degree">CHSE Odisha (Class XI–XII) | 2021 – 2022</div>
+        <p>Higher Secondary Education in Science &amp; Mathematics.</p>
       </div>
 
+      <div class="education-card">
+        <h3>Upgraded High School, Jalpali</h3>
+        <div class="degree">BSE Odisha (Class X) | 2020</div>
+        <p>Secondary School Certificate Examination.</p>
+      </div>
     </div>
-
   </div>
 </section>
 
 <!-- SKILLS -->
-
 <section id="skills">
   <div class="container">
-
     <div class="section-head">
       <div class="section-tag">Technical Capabilities</div>
-      <h2 class="section-title">Technical Skills & Interests</h2>
-      <p class="section-intro">
-        Areas of academic study, project work and
-        developing technical knowledge.
-      </p>
+      <h2 class="section-title">Technical Skills &amp; Tools</h2>
     </div>
 
     <div class="grid">
-
       <div class="card">
         <div class="card-icon">⚡</div>
-        <h3>Power Systems</h3>
-        <p>
-          Understanding of power generation, transmission,
-          distribution, substation configurations and
-          power system stability.
-        </p>
+        <h3>Power Systems &amp; Grids</h3>
+        <p>Power generation, EHV transmission, distribution networks, HT/LT systems, protection, and transient stability.</p>
       </div>
-
       <div class="card">
         <div class="card-icon">🔌</div>
         <h3>Substation Engineering</h3>
-        <p>
-          Single Line Diagrams, voltage transformation,
-          substation equipment and electrical network
-          interconnections.
-        </p>
+        <p>Single Line Diagram (SLD) preparation, substation layout &amp; design, transformers, switchgear, isolators, and busbars.</p>
       </div>
-
       <div class="card">
-        <div class="card-icon">🌐</div>
-        <h3>Smart Grid Technologies</h3>
-        <p>
-          Smart metering, intelligent monitoring,
-          grid communication, distributed energy resources
-          and modern grid concepts.
-        </p>
+        <div class="card-icon">⚙️</div>
+        <h3>Automation &amp; PLC</h3>
+        <p>Siemens SIMATIC PLC fundamentals, PLC/HMI/SCADA basics, electrical machines, and power electronics.</p>
       </div>
-
       <div class="card">
         <div class="card-icon">☀️</div>
         <h3>Renewable Energy</h3>
-        <p>
-          Solar photovoltaic systems, alternative energy
-          generation and hybrid renewable energy concepts.
-        </p>
+        <p>Solar PV systems, wind energy, hybrid perovskite solar cells with droplet-based energy harvesting.</p>
       </div>
-
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3>MATLAB &amp; Simulink</h3>
+        <p>Simscape Electrical power system modeling, neural network control simulations, and signal processing.</p>
+      </div>
       <div class="card">
         <div class="card-icon">🤖</div>
-        <h3>Artificial Intelligence</h3>
-        <p>
-          Artificial Neural Networks, Backpropagation
-          and intelligent computational applications
-          in engineering.
-        </p>
+        <h3>Python &amp; Machine Learning</h3>
+        <p>Python data structures, web data retrieval, ANN with Backpropagation, and ML project management.</p>
       </div>
-
-      <div class="card">
-        <div class="card-icon">🧠</div>
-        <h3>Deep Learning</h3>
-        <p>
-          Neural network fundamentals, model training,
-          generalization, optimization and learning methods.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">📊</div>
-        <h3>Engineering Analysis</h3>
-        <p>
-          Electrical system concepts, technical problem
-          understanding, engineering diagrams and
-          project-based learning.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">📈</div>
-        <h3>Project Management</h3>
-        <p>
-          Academic project planning, coordination,
-          task organization and project leadership.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">💡</div>
-        <h3>Product & Marketing Management</h3>
-        <p>
-          Academic understanding of product management,
-          marketing principles and business concepts.
-        </p>
-      </div>
-
     </div>
-
-    <div class="pill-list">
-      <span class="pill">Electrical Engineering</span>
-      <span class="pill">Power Generation</span>
-      <span class="pill">Power Transmission</span>
-      <span class="pill">Power Distribution</span>
-      <span class="pill">Substation SLD</span>
-      <span class="pill">Renewable Energy</span>
-      <span class="pill">ANN</span>
-      <span class="pill">Backpropagation</span>
-      <span class="pill">Deep Learning</span>
-      <span class="pill">Smart Grid</span>
-    </div>
-
   </div>
 </section>
 
 <!-- PROJECTS -->
-
 <section id="projects">
   <div class="container">
-
     <div class="section-head">
       <div class="section-tag">Practical Engineering Work</div>
       <h2 class="section-title">Featured Projects</h2>
-      <p class="section-intro">
-        Academic projects demonstrating my interest in
-        electrical power systems, renewable energy and
-        Artificial Intelligence.
-      </p>
     </div>
 
     <div class="grid">
-
-      <!-- PROJECT 1 -->
-
       <article class="card project-card">
-
         <div class="project-number">PROJECT 01 · POWER SYSTEMS</div>
-
-        <h3>
-          Design and Development of Substation
-          Single Line Diagrams (SLD)
-        </h3>
-
-        <p>
-          Worked on developing Single Line Diagrams for
-          multiple electrical substation voltage configurations.
-          The work involved understanding how electrical
-          power system components are represented and
-          interconnected in substation networks.
-        </p>
-
-        <p>
-          Studied the representation of transformers,
-          busbars, circuit breakers, isolators and associated
-          electrical equipment in substation configurations.
-        </p>
-
+        <h3>Design and Development of Substation Single Line Diagrams (SLD)</h3>
+        <p>Developed SLDs for multiple electrical substation voltage configurations, detailing transformers, busbars, circuit breakers, isolators, and protection schemes.</p>
         <div class="project-details">
           <strong>Voltage Configurations</strong>
-          <p>
-            220/132/33 kV<br>
-            132/11 kV<br>
-            66/11 kV
-          </p>
+          <p>220/132/33 kV (LILO) · 132/11 kV · 66/11 kV</p>
         </div>
-
-        <div class="project-details">
-          <strong>Technical Focus</strong>
-          <p>
-            Substation Architecture · Power Transformation ·
-            Electrical Network Representation
-          </p>
-        </div>
-
       </article>
 
-      <!-- PROJECT 2 -->
-
       <article class="card project-card">
-
         <div class="project-number">PROJECT 02 · RENEWABLE ENERGY</div>
-
-        <h3>
-          Hybrid Electricity Generation Using
-          Solar Energy and Rainfall
-        </h3>
-
-        <p>
-          Explored a hybrid renewable energy generation
-          concept combining electricity generation from
-          sunlight and rainfall.
-        </p>
-
-        <p>
-          The project focuses on understanding solar
-          photovoltaic energy conversion and rainfall-based
-          energy harvesting, and exploring the potential
-          integration of different renewable energy sources.
-        </p>
-
-        <p>
-          The concept highlights the importance of
-          alternative energy resources and sustainable
-          electricity generation.
-        </p>
-
+        <h3>Hybrid Perovskite Solar Cells Harnessing Sunlight &amp; Raindrops (PPD)</h3>
+        <p>Explored a hybrid renewable energy system integrating solar photovoltaic energy conversion with rainfall-based energy harvesting for continuous sustainable power.</p>
         <div class="project-details">
           <strong>Technical Focus</strong>
-          <p>
-            Solar Energy · Rainfall Energy Harvesting ·
-            Hybrid Renewable Energy
-          </p>
+          <p>Solar Energy · Rainfall Energy Harvesting · Hybrid Systems</p>
         </div>
-
       </article>
-
-      <!-- PROJECT 3 -->
 
       <article class="card project-card">
-
         <div class="project-number">PROJECT 03 · ARTIFICIAL INTELLIGENCE</div>
-
-        <h3>
-          Power System Stability Using ANN
-          and Backpropagation
-        </h3>
-
-        <p>
-          Academic project focused on the application
-          of Artificial Neural Networks (ANN) and the
-          Backpropagation learning algorithm for
-          power system stability analysis.
-        </p>
-
-        <p>
-          Explored neural network architecture,
-          learning mechanisms and the potential of
-          intelligent computational techniques for
-          electrical power system studies.
-        </p>
-
-        <p>
-          This project connects Artificial Intelligence
-          concepts with modern electrical engineering
-          applications.
-        </p>
-
+        <h3>Power System Stability Using ANN and Backpropagation</h3>
+        <p>Modeled and simulated intelligent transient stability assessment in MATLAB/Simulink (`finalmat1`) using an ANN Controller with Backpropagation to improve rotor angle stability.</p>
         <div class="project-details">
           <strong>Technical Focus</strong>
-          <p>
-            Artificial Neural Networks · Backpropagation ·
-            Power System Stability
-          </p>
+          <p>MATLAB/Simulink · ANN · Backpropagation · Transient Stability</p>
         </div>
-
         <span class="role-label">Project Leadership</span>
-
       </article>
-
     </div>
-
   </div>
 </section>
 
-<!-- LEADERSHIP -->
-
-<section id="leadership">
-  <div class="container">
-
-    <div class="section-head">
-      <div class="section-tag">Leadership & Collaboration</div>
-      <h2 class="section-title">Project Leadership</h2>
-    </div>
-
-    <div class="career-box">
-      <h3>Academic Project Leadership</h3>
-
-      <p>
-        Took a project leadership role in academic project
-        work, with an interest in coordinating technical
-        activities, organizing tasks and maintaining focus
-        on project objectives.
-      </p>
-
-      <p>
-        Developed an understanding of teamwork,
-        technical communication, project coordination
-        and collaborative problem-solving through
-        engineering project activities.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<!-- CAREER -->
-
-<section id="career">
-  <div class="container">
-
-    <div class="section-head">
-      <div class="section-tag">Professional Direction</div>
-      <h2 class="section-title">Career Interests</h2>
-    </div>
-
-    <div class="career-box">
-
-      <h3>Building a Career in the Electrical Energy Sector</h3>
-
-      <p>
-        I am interested in developing a professional career
-        in the electrical power and energy industry.
-        My focus areas include power system engineering,
-        substation operations and maintenance,
-        transmission and distribution networks,
-        renewable energy and Smart Grid technologies.
-      </p>
-
-      <p>
-        I am also interested in exploring the application
-        of Artificial Intelligence and Deep Learning
-        in electrical engineering and modern power systems.
-      </p>
-
-      <div class="pill-list">
-        <span class="pill">Power System Engineering</span>
-        <span class="pill">Substation Engineering</span>
-        <span class="pill">Electrical O&M</span>
-        <span class="pill">Transmission & Distribution</span>
-        <span class="pill">Renewable Energy</span>
-        <span class="pill">Smart Grid</span>
-        <span class="pill">AI in Power Systems</span>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- CERTIFICATIONS -->
-
+<!-- CERTIFICATIONS & INTERNSHIPS -->
 <section id="certifications">
   <div class="container">
-
     <div class="section-head">
-      <div class="section-tag">Professional Development</div>
-      <h2 class="section-title">Certifications & Training</h2>
+      <div class="section-tag">Verified Credentials</div>
+      <h2 class="section-title">Internships, Training &amp; Certifications</h2>
       <p class="section-intro">
-        This section is reserved for verified technical
-        certifications, workshops and professional training
-        records.
+        Verified industrial internships, technical workshops, and online specializations. Click any certificate button to view the full document or verify online.
       </p>
     </div>
 
-    <div class="cert-note">
-      Verified certificates and training details can be
-      added here as they become available. Only genuine
-      credentials will be displayed.
+    <h3 class="cert-subhead">Industrial Internships &amp; Training</h3>
+    <div class="grid">
+      <div class="card cert-card">
+        <span class="cert-badge">Internship</span>
+        <div class="cert-meta">05 Jun 2026 – 04 Jul 2026</div>
+        <h3>OHPC – Burla Power House (HHEP)</h3>
+        <p>Generating units, 11/132 kV generator transformers, high-pressure oil pumps, switchyard maintenance, and Excitation/AVR systems.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=2" target="_blank" rel="noopener noreferrer">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">Internship</span>
+        <div class="cert-meta">25 Jun 2026 – 24 Jul 2026</div>
+        <h3>Mahanadi Coalfields Limited (MCL)</h3>
+        <p>E&amp;M (TA) Dept., HQ Burla (Sambalpur). Power distribution, substations, protection systems, and electrical equipment. Ref: MCL/GM/HRD/2026-27/1171.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=6" target="_blank" rel="noopener noreferrer">Dept. Cert</a>
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=7" target="_blank" rel="noopener noreferrer">HRD Cert</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">Vocational Training</span>
+        <div class="cert-meta">05 Jun 2025 – 05 Jul 2025</div>
+        <h3>OPTCL – 220/132/33 kV GSS, Bargarh (New)</h3>
+        <p>Transmission &amp; Distribution System operations, EHV substation equipment, safety, and maintenance practices.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=1" target="_blank" rel="noopener noreferrer">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">Summer Internship</span>
+        <div class="cert-meta">01 Jun 2024 – 30 Jun 2024</div>
+        <h3>Hindalco Industries Ltd. – Hirakud Power</h3>
+        <p>Captive Power Plant Department, Hirakud Complex. Industrial power generation and electrical plant exposure.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=8" target="_blank" rel="noopener noreferrer">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">Certification</span>
+        <div class="cert-meta">07 Mar 2026 · 2 hrs</div>
+        <h3>Siemens SITRAIN – SIMATIC Basics of PLC</h3>
+        <p>PLC tasks, hardware, modular SIMATIC controllers, I/O modules, and industrial communication.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=3" target="_blank" rel="noopener noreferrer">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">National Seminar</span>
+        <div class="cert-meta">14–15 Nov 2025</div>
+        <h3>ANRF National Seminar – IoT Smart Grid</h3>
+        <p>IoT Driven Smart Grid: Enhancing Functionality with VLSI Technology, hosted by Dept. of EE, GCE Kalahandi.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=4" target="_blank" rel="noopener noreferrer">View Certificate</a>
+        </div>
+      </div>
     </div>
 
+    <h3 class="cert-subhead">Verified Online Certifications (Coursera &amp; Webinars)</h3>
+    <div class="grid">
+      <div class="card cert-card">
+        <span class="cert-badge">Vanderbilt University</span>
+        <div class="cert-meta">May 16, 2025</div>
+        <h3>Introduction to Programming with MATLAB</h3>
+        <p>Coursera verified course authorized by Vanderbilt University.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm" href="https://coursera.org/verify/UMLD2TO06EEM" target="_blank" rel="noopener noreferrer">Verify Online →</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">Duke University</span>
+        <div class="cert-meta">Apr 20, 2025</div>
+        <h3>Managing Machine Learning Projects</h3>
+        <p>Coursera verified course authorized by Duke University.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm" href="https://coursera.org/verify/CGWNJQ8B6GZD" target="_blank" rel="noopener noreferrer">Verify Online →</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">Duke University</span>
+        <div class="cert-meta">Mar 31, 2025</div>
+        <h3>Introduction to Machine Learning</h3>
+        <p>Coursera verified course authorized by Duke University.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm" href="https://coursera.org/verify/2FCV0PNFQ2NN" target="_blank" rel="noopener noreferrer">Verify Online →</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">University of Michigan</span>
+        <div class="cert-meta">Sep 20, 2024</div>
+        <h3>Programming for Everybody (Python)</h3>
+        <p>Coursera verified course authorized by University of Michigan.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm" href="https://coursera.org/verify/ID14EQBEB9GX" target="_blank" rel="noopener noreferrer">Verify Online →</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">University of Michigan</span>
+        <div class="cert-meta">Sep 27, 2024</div>
+        <h3>Python Data Structures</h3>
+        <p>Coursera verified course authorized by University of Michigan.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm" href="https://coursera.org/verify/0VHA1FM7NOVA" target="_blank" rel="noopener noreferrer">Verify Online →</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">University of Michigan</span>
+        <div class="cert-meta">Nov 8, 2024</div>
+        <h3>Using Python to Access Web Data</h3>
+        <p>Coursera verified course authorized by University of Michigan.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm" href="https://coursera.org/verify/5X2KGPNBLV3X" target="_blank" rel="noopener noreferrer">Verify Online →</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">University of Michigan</span>
+        <div class="cert-meta">Oct 26, 2024</div>
+        <h3>Capstone: Retrieving, Processing &amp; Visualizing Data</h3>
+        <p>Coursera verified course authorized by University of Michigan.</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm" href="https://coursera.org/verify/VLZRLX6UTKHP" target="_blank" rel="noopener noreferrer">Verify Online →</a>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <span class="cert-badge">Webinar</span>
+        <div class="cert-meta">Ref: HIR/ARISE/2026/010</div>
+        <h3>ARISE HUB – The Rise of the AI-Native Professional</h3>
+        <p>Organized by ARISE HUB &amp; HireKarma (DPIIT, Startup Odisha, MSME).</p>
+        <div class="cert-actions">
+          <a class="btn btn-sm btn-outline" href="certificate.pdf#page=5" target="_blank" rel="noopener noreferrer">View Certificate</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- RESUME -->
-
 <section id="resume">
   <div class="container">
-
     <div class="section-head">
       <div class="section-tag">Professional Profile</div>
-      <h2 class="section-title">Resume & Professional Information</h2>
+      <h2 class="section-title">Resume &amp; Complete Certificate Bundle</h2>
     </div>
 
     <div class="career-box">
-      <h3>Explore My Professional Background</h3>
-
+      <h3>Download My CV or View All Certificates</h3>
       <p>
-        My academic background, technical interests and
-        engineering project work are presented throughout
-        this portfolio.
+        Access my latest CV covering education, industrial internships (OPTCL, OHPC, MCL, Hindalco), Siemens PLC certification, and technical projects.
       </p>
-
-      <p>
-        For my latest professional information and
-        opportunities, connect through my GitHub profile
-        or LinkedIn account.
-      </p>
-
       <div class="actions">
-        <a class="btn"
-           href="https://github.com/hritikbiswal211-source"
-           target="_blank"
-           rel="noopener noreferrer">
-           GitHub Profile →
-        </a>
+        <a class="btn" href="HRITIK_CV.pdf" target="_blank" rel="noopener noreferrer">Open / Download CV (PDF) →</a>
+        <a class="btn btn-outline" href="certificate.pdf" target="_blank" rel="noopener noreferrer">Open Full Certificate PDF</a>
       </div>
     </div>
-
   </div>
 </section>
 
 <!-- CONTACT -->
-
 <section id="contact">
   <div class="container">
-
     <div class="contact-box">
-
       <div class="section-tag">Get In Touch</div>
-
-      <h2 class="section-title">
-        Let's Connect & Collaborate
-      </h2>
-
+      <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
       <p>
-        I am interested in connecting with engineering
-        professionals, recruiters, students and technology
-        enthusiasts who share an interest in power systems,
-        renewable energy and emerging technologies.
+        Interested in connecting with electrical engineering professionals, recruiters, and researchers in power systems, substations, renewable energy, and AI.
       </p>
-
-      <p>
-        Thank you for visiting my professional portfolio.
-      </p>
-
-      <a class="github-link"
-         href="https://github.com/hritikbiswal211-source"
-         target="_blank"
-         rel="noopener noreferrer">
-         Visit My GitHub Profile →
-      </a>
-
+      <div class="contact-links">
+        <a class="btn" href="mailto:hritikbiswal211@gmail.com">Email Me</a>
+        <a class="btn btn-outline" href="tel:+917847822621">+91 78478 22621</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/hritik-biswal-7368642a1" target="_blank" rel="noopener noreferrer">LinkedIn (21.5K+)</a>
+        <a class="btn btn-outline" href="https://github.com/hritikbiswal211-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
     </div>
-
   </div>
 </section>
 
